@@ -9,8 +9,8 @@ The lack of external optional content, references for further investigation, or 
 * the _MVC pattern_
 
 ### Design
-* units of measure as related to design
-* principles of design
+* units of measure as related to design (note android developement's tendency to specific pts instead of device-scaled pixels)
+* principles of design [1](https://ustwo.com/ppp) [2](https://www.google.com/design/spec/material-design/introduction.html)
 * _UX design_
 * _A/B testing_
 
