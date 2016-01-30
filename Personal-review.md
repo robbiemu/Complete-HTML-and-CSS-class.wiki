@@ -4,10 +4,11 @@ Many of the css and html preferences he expresses in his choice of examples make
 
 The lack of external optional content, references for further investigation, or preparedness for continuing on to html5 organizational concept like _flex_, `articles`, `sections`, and `main`, were disappointing. Also lacking were introductory tie-ins for essentials like
 
-## Programming
+### Programming
 * _javascript_
 * the _MVC pattern_
-## Design
+
+### Design
 * units of measure as related to design
 * principles of design
 * _UX design_
