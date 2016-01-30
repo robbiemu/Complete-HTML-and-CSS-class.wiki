@@ -2,7 +2,7 @@ This was a zero-to-hero class for HTML and CSS. I've done this work professional
 
 # URL and sources
 This class is available at [completewebdeveloper](http://completewebdeveloper.com/courses/complete-html-css-course-from-novice-to-professional), and I [[enrolled|Proof-of-enrollment]] in it through a wccftechdeals offer as a "pay what you want" bundle of courses.
-This class is also available at [Udemy](https://www.udemy.com/htmlwebsite/)
+This class is also available at [Udemy](https://www.udemy.com/htmlwebsite/), where certification is in fact offered.
 
 # Curriculum
 ![](https://i.imgur.com/Y5XL6nI.png)
