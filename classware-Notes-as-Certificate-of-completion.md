@@ -2,5 +2,5 @@ Sometimes you want a certificate for structured learning but the media you are u
 
 # Links
 
-* demonstration of enrollment
+* [[demonstration of enrollment|Complete-HTML-and-CSS-class]]
 * description of this course
