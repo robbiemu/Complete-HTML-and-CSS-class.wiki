@@ -5,13 +5,13 @@ Many of the css and html preferences he expresses in his choice of examples make
 The lack of external optional content, references for further investigation, or preparedness for continuing on to html5 organizational concept like _flex_, `articles`, `sections`, and `main`, were disappointing. Also lacking were introductory tie-ins for essentials like
 
 ### Programming
-* _javascript_
-* the _MVC pattern_
+* **javascript**
+* the **MVC pattern**
 
 ### Design
-* units of measure as related to design _(note android developement's tendency to specific pts instead of device-scaled pixels)_
-* principles of design [1](https://ustwo.com/ppp) [2](https://www.google.com/design/spec/material-design/introduction.html)
-* _UX design_
-* _A/B testing_
+* **units of measure** as related to design _(note android developement's tendency to specific pts instead of device-scaled pixels)_
+* **principles of design** [1](https://ustwo.com/ppp) [2](https://www.google.com/design/spec/material-design/introduction.html)
+* **UX design**
+* **A/B testing**
 
 It did not feel fresh, nor replete. On the other hand, it does help people quickly get started, and provides decent coverage of html and css fundamentals.
